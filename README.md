@@ -35,3 +35,42 @@ students, book issuing and returning activities.
 7. As a librarian, I want to manage book returns, so that returned books are available again.
 
 8. As a faculty member, I want to search reference books, so that I can use them for teaching.
+
+
+## Task 3: Acceptance Criteria
+
+### User Story 1: Search Books
+
+- Given the student is on the library system,
+- When the student enters a book name,
+- Then the system should display the matching books.
+
+### User Story 2: Borrow Books
+
+- Given the student is logged into the system,
+- When the student selects an available book,
+- Then the system should allow the student to borrow the book.
+
+### User Story 3: View Issued Books
+
+- Given the student is logged into the system,
+- When the student opens the issued books section,
+- Then the system should display all issued books.
+
+### User Story 4: Add New Books
+
+- Given the admin is logged into the system,
+- When the admin enters new book details,
+- Then the system should add the book to the library records.
+
+### User Story 5: Manage Student Records
+
+- Given the admin is logged into the system,
+- When the admin updates student details,
+- Then the system should save the updated information.
+
+### User Story 6: Issue Books
+
+- Given a book is available in the library,
+- When the librarian issues the book to a student,
+- Then the system should update the book status as issued.
