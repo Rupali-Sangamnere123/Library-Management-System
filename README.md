@@ -84,3 +84,14 @@ students, book issuing and returning activities.
 - [ ] Acceptance criteria are defined.
 - [ ] Required resources are identified.
 - [ ] User story is estimated by the development team.
+
+
+## Task 5: Definition of Done (DoD)
+
+- [ ] Coding is completed.
+- [ ] Code is reviewed.
+- [ ] All required features are implemented.
+- [ ] Unit testing is completed.
+- [ ] All identified bugs are fixed.
+- [ ] Acceptance criteria are satisfied.
+- [ ] Documentation is updated.
