@@ -74,3 +74,13 @@ students, book issuing and returning activities.
 - Given a book is available in the library,
 - When the librarian issues the book to a student,
 - Then the system should update the book status as issued.
+
+
+## Task 4: Definition of Ready (DoR)
+
+- [ ] User story is clearly written.
+- [ ] User role is identified.
+- [ ] User requirements are clearly understood.
+- [ ] Acceptance criteria are defined.
+- [ ] Required resources are identified.
+- [ ] User story is estimated by the development team.
